@@ -1,0 +1,20 @@
+{
+  "name": "cashu",
+  "package": "cashu",
+  "version": "1.0.0",
+  "title": "مكتبة cashu للغة APL",
+  "description": "مكتبة cashu للغة APL. كلمات عربية للغة APL تلف حزمة cashu.",
+  "entry": "cashu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cashu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cashu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cashu"
+}
