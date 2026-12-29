@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة cashu للغة APL
 
 مكتبة cashu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cashu`.
